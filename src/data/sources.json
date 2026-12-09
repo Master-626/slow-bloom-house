@@ -1,0 +1,79 @@
+[
+  {
+    "id": "victorian-1884",
+    "title": "Language of Flowers (1884), public-domain flower dictionary",
+    "url": "https://www.gutenberg.org/files/31591/31591-h/31591-h.htm",
+    "kind": "historical-primary",
+    "scope": "Selected Victorian associations. This is one dictionary, not a universal Western code. Original short paraphrases and translations only."
+  },
+  {
+    "id": "vam-symbols",
+    "title": "Chinese Plant Symbols, museum education resource",
+    "url": "https://media.vam.ac.uk/media/documents/legacy_documents/file_upload/13579_file.pdf",
+    "kind": "museum",
+    "scope": "Peony: flourishing and honor; chrysanthemum: endurance; lotus: purity; plum: good fortune."
+  },
+  {
+    "id": "shanghai-culture",
+    "title": "Learning guide to China’s flower culture, municipal information portal",
+    "url": "https://english.shanghai.gov.cn/en-LearnChinese/20240423/62ae7a47ad7246378335b90abc4a2902.html",
+    "kind": "public-cultural-guide",
+    "scope": "Chinese orchid, plum, lotus and peony associations; contemporary rose and pink-flower gifts; chrysanthemum and white-flower mourning context. Conservative app rules are not universal prohibitions."
+  },
+  {
+    "id": "jp-handbook",
+    "title": "Introductory flower-language handbook, hosted by the agriculture ministry",
+    "url": "https://www.maff.go.jp/chushi/heya/attach/pdf/tenji6-79.pdf",
+    "kind": "public-cultural-guide",
+    "scope": "Contemporary Japanese meanings: sunflower, sweet pea, delphinium, baby’s breath, freesia, mimosa, lisianthus, blue star, ranunculus, cherry. Source is contemporary, not an ancient canon."
+  },
+  {
+    "id": "jp-seasonal",
+    "title": "Flowers for seasonal occasions, agriculture ministry",
+    "url": "https://www.maff.go.jp/j/pr/aff/1702/spe1_02.html",
+    "kind": "public-cultural-guide",
+    "scope": "Contemporary Japanese sweet-pea departures, gerbera encouragement, roses for anniversaries and seasonal gift contexts."
+  },
+  {
+    "id": "jp-tulip",
+    "title": "About tulips, municipal horticulture guide",
+    "url": "https://www.town.kitajima.lg.jp/docs/58.html",
+    "kind": "public-cultural-guide",
+    "scope": "Tulips and generous affection or consideration."
+  },
+  {
+    "id": "jp-shrine",
+    "title": "Flower crowns in shrine practice",
+    "url": "https://www.tooka-ebisu.or.jp/2022/07/01/%E5%B7%AB%E5%A5%B3%E3%82%88%E3%82%8A%E3%83%BC%E8%8A%B1%E5%86%A0%EF%BC%88%E3%81%AF%E3%81%AA%E3%81%8B%E3%82%93%EF%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%83%BC/",
+    "kind": "cultural-primary",
+    "scope": "Cherry as inner beauty; chrysanthemum as longevity and happiness. Funeral safeguards are separate editorial etiquette rules."
+  },
+  {
+    "id": "jp-cosmos",
+    "title": "Weekly flowers: cosmos, agriculture ministry",
+    "url": "https://www.maff.go.jp/kinki/seisan/engeitokusan/hana/weekly_flower/20231002.html",
+    "kind": "public-cultural-guide",
+    "scope": "Cosmos and harmony or peace."
+  },
+  {
+    "id": "jp-lisianthus",
+    "title": "Lisianthus flower introduction, prefectural agriculture service",
+    "url": "https://www.pref.nagano.lg.jp/kamichi/nosei-aec/r6/hinmokusyoukai-torukogikyou.html",
+    "kind": "public-cultural-guide",
+    "scope": "Lisianthus and gratitude, hope, lasting love and kindness."
+  },
+  {
+    "id": "contemporary-convention",
+    "title": "Contemporary shared gift conventions — editorial register",
+    "url": null,
+    "kind": "editorial-general-knowledge",
+    "scope": "Original, AI-assisted wording for commonly shared modern associations or transparent cross-cultural adaptations. These entries make no claim of uniquely Chinese, Japanese, or Victorian origin; verify with a recipient when personal traditions matter. Contributions should replace broad provenance with specific primary references."
+  },
+  {
+    "id": "caution-editorial",
+    "title": "Conservative gifting rules — editorial register",
+    "url": null,
+    "kind": "editorial-policy",
+    "scope": "Precautionary choices for this application, not claims about every member of a culture. White chrysanthemum and white lily are memorial-only across the broad culture choices. Camellia and lavender are restricted where a secondary reading can conflict with the intended occasion."
+  }
+]
