@@ -1,0 +1,2489 @@
+[
+  {
+    "id": "rose",
+    "scientific": "Rosa × hybrida",
+    "names": {
+      "en": "Red rose",
+      "zh-Hans": "红玫瑰",
+      "zh-Hant": "紅玫瑰",
+      "ja": "赤いバラ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Love, offered openly",
+          "zh-Hans": "坦诚相爱的心意",
+          "zh-Hant": "坦誠相愛的心意",
+          "ja": "まっすぐに伝える愛情"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Love, offered openly",
+          "zh-Hans": "坦诚相爱的心意",
+          "zh-Hant": "坦誠相愛的心意",
+          "ja": "まっすぐに伝える愛情"
+        },
+        "sourceIds": [
+          "jp-seasonal"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Love, offered openly",
+          "zh-Hans": "坦诚相爱的心意",
+          "zh-Hant": "坦誠相愛的心意",
+          "ja": "まっすぐに伝える愛情"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "love",
+      "romance",
+      "beloved",
+      "爱",
+      "爱情",
+      "愛情",
+      "恋",
+      "愛してる"
+    ],
+    "occasions": [
+      "anniversary",
+      "thinking"
+    ],
+    "cautions": [],
+    "color": "#b95d62",
+    "form": "rose"
+  },
+  {
+    "id": "pink-rose",
+    "scientific": "Rosa × hybrida",
+    "names": {
+      "en": "Pink rose",
+      "zh-Hans": "粉玫瑰",
+      "zh-Hant": "粉玫瑰",
+      "ja": "ピンクのバラ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A heartfelt thank-you",
+          "zh-Hans": "真心的感谢",
+          "zh-Hant": "真心的感謝",
+          "ja": "心からのありがとう"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "A heartfelt thank-you",
+          "zh-Hans": "真心的感谢",
+          "zh-Hant": "真心的感謝",
+          "ja": "心からのありがとう"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Gentle affection",
+          "zh-Hans": "温柔的牵挂",
+          "zh-Hant": "溫柔的牽掛",
+          "ja": "やさしい思いやり"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "thanks",
+      "gratitude",
+      "appreciate",
+      "谢谢",
+      "感谢",
+      "感謝",
+      "ありがとう"
+    ],
+    "occasions": [
+      "gratitude",
+      "thinking",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#dca7a0",
+    "form": "rose"
+  },
+  {
+    "id": "tulip",
+    "scientific": "Tulipa gesneriana",
+    "names": {
+      "en": "Pink tulip",
+      "zh-Hans": "粉郁金香",
+      "zh-Hant": "粉鬱金香",
+      "ja": "ピンクのチューリップ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Gentle affection",
+          "zh-Hans": "温柔的牵挂",
+          "zh-Hant": "溫柔的牽掛",
+          "ja": "やさしい思いやり"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "A generous heart",
+          "zh-Hans": "宽厚的心意",
+          "zh-Hant": "寬厚的心意",
+          "ja": "分け隔てないやさしさ"
+        },
+        "sourceIds": [
+          "jp-tulip"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Gentle affection",
+          "zh-Hans": "温柔的牵挂",
+          "zh-Hant": "溫柔的牽掛",
+          "ja": "やさしい思いやり"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "care",
+      "kindness",
+      "warmth",
+      "关心",
+      "關心",
+      "思いやり"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary",
+      "apology"
+    ],
+    "cautions": [],
+    "color": "#c48387",
+    "form": "cup"
+  },
+  {
+    "id": "sunflower",
+    "scientific": "Helianthus annuus",
+    "names": {
+      "en": "Dwarf sunflower",
+      "zh-Hans": "矮向日葵",
+      "zh-Hant": "矮向日葵",
+      "ja": "小輪のヒマワリ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Warmth and everyday joy",
+          "zh-Hans": "温暖与日常喜悦",
+          "zh-Hant": "溫暖與日常喜悅",
+          "ja": "日々を照らす喜び"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Looking toward someone dear",
+          "zh-Hans": "心向珍视的人",
+          "zh-Hant": "心向珍視的人",
+          "ja": "大切な人への憧れ"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Looking toward someone dear",
+          "zh-Hans": "心向珍视的人",
+          "zh-Hant": "心向珍視的人",
+          "ja": "大切な人への憧れ"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "sunshine",
+      "cheer",
+      "proud",
+      "support",
+      "阳光",
+      "加油",
+      "陽光",
+      "頑張って",
+      "応援"
+    ],
+    "occasions": [
+      "encouragement",
+      "celebration"
+    ],
+    "cautions": [],
+    "color": "#d9ae55",
+    "form": "daisy"
+  },
+  {
+    "id": "peony",
+    "scientific": "Paeonia suffruticosa",
+    "names": {
+      "en": "Tree peony",
+      "zh-Hans": "牡丹",
+      "zh-Hant": "牡丹",
+      "ja": "ボタン"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Flourishing, with good fortune",
+          "zh-Hans": "丰盛与吉祥",
+          "zh-Hant": "豐盛與吉祥",
+          "ja": "豊かさと幸運への願い"
+        },
+        "sourceIds": [
+          "vam-symbols"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Flourishing, with good fortune",
+          "zh-Hans": "丰盛与吉祥",
+          "zh-Hant": "豐盛與吉祥",
+          "ja": "豊かさと幸運への願い"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A shy, unspoken feeling",
+          "zh-Hans": "含蓄而羞涩的情意",
+          "zh-Hant": "含蓄而羞澀的情意",
+          "ja": "ひそやかな恥じらい"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "fortune",
+      "prosperity",
+      "wedding",
+      "幸福",
+      "富贵",
+      "富貴",
+      "祝福",
+      "結婚"
+    ],
+    "occasions": [
+      "celebration",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#c48a99",
+    "form": "rose"
+  },
+  {
+    "id": "lotus",
+    "scientific": "Nelumbo nucifera",
+    "names": {
+      "en": "Pink lotus",
+      "zh-Hans": "粉荷花",
+      "zh-Hant": "粉荷花",
+      "ja": "桃色のハス"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "vam-symbols"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "calm",
+      "peace",
+      "pure",
+      "平静",
+      "宁静",
+      "平靜",
+      "寧靜",
+      "穏やか"
+    ],
+    "occasions": [
+      "encouragement",
+      "apology",
+      "memorial"
+    ],
+    "cautions": [],
+    "color": "#dca6b0",
+    "form": "cup"
+  },
+  {
+    "id": "plum",
+    "scientific": "Prunus mume",
+    "names": {
+      "en": "Plum blossom",
+      "zh-Hans": "梅花",
+      "zh-Hant": "梅花",
+      "ja": "ウメ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Hope that outlasts winter",
+          "zh-Hans": "穿过寒冬的希望",
+          "zh-Hant": "穿過寒冬的希望",
+          "ja": "冬を越える希望"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Quiet grace and integrity",
+          "zh-Hans": "清雅与正直",
+          "zh-Hant": "清雅與正直",
+          "ja": "静かな気品と誠実さ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Staying true over time",
+          "zh-Hans": "岁月不改的忠诚",
+          "zh-Hant": "歲月不改的忠誠",
+          "ja": "時を重ねても変わらない心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "winter",
+      "resilience",
+      "brave",
+      "寒冬",
+      "坚持",
+      "坚强",
+      "堅持",
+      "堅強",
+      "冬",
+      "強い"
+    ],
+    "occasions": [
+      "encouragement",
+      "celebration"
+    ],
+    "cautions": [],
+    "color": "#c98291",
+    "form": "star"
+  },
+  {
+    "id": "orchid",
+    "scientific": "Cymbidium ensifolium",
+    "names": {
+      "en": "Cymbidium orchid",
+      "zh-Hans": "建兰",
+      "zh-Hant": "建蘭",
+      "ja": "ケンラン"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Quiet grace and integrity",
+          "zh-Hans": "清雅与正直",
+          "zh-Hant": "清雅與正直",
+          "ja": "静かな気品と誠実さ"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Beauty without display",
+          "zh-Hans": "不事张扬的美好",
+          "zh-Hant": "不事張揚的美好",
+          "ja": "飾らない美しさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Beauty without display",
+          "zh-Hans": "不事张扬的美好",
+          "zh-Hant": "不事張揚的美好",
+          "ja": "飾らない美しさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "respect",
+      "elegance",
+      "teacher",
+      "敬意",
+      "尊敬",
+      "老师",
+      "老師",
+      "先生"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#c9ad73",
+    "form": "star"
+  },
+  {
+    "id": "cherry",
+    "scientific": "Prunus serrulata",
+    "names": {
+      "en": "Cherry blossom",
+      "zh-Hans": "樱花",
+      "zh-Hant": "櫻花",
+      "ja": "サクラ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A new season together",
+          "zh-Hans": "共同迎接新的时节",
+          "zh-Hant": "共同迎接新的時節",
+          "ja": "一緒に迎える新しい季節"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Beauty held within",
+          "zh-Hans": "内心的美好",
+          "zh-Hant": "內心的美好",
+          "ja": "心に宿る美しさ"
+        },
+        "sourceIds": [
+          "jp-shrine"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "A new season together",
+          "zh-Hans": "共同迎接新的时节",
+          "zh-Hant": "共同迎接新的時節",
+          "ja": "一緒に迎える新しい季節"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "spring",
+      "beginning",
+      "new",
+      "开始",
+      "春天",
+      "開始",
+      "はじまり",
+      "春"
+    ],
+    "occasions": [
+      "celebration",
+      "thinking"
+    ],
+    "cautions": [],
+    "color": "#e4b6ae",
+    "form": "star"
+  },
+  {
+    "id": "chrysanthemum",
+    "scientific": "Chrysanthemum × morifolium",
+    "names": {
+      "en": "White chrysanthemum",
+      "zh-Hans": "白菊",
+      "zh-Hant": "白菊",
+      "ja": "白いキク"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Dignity that endures",
+          "zh-Hans": "经久不改的风骨",
+          "zh-Hant": "經久不改的風骨",
+          "ja": "長く続く気高さ"
+        },
+        "sourceIds": [
+          "vam-symbols"
+        ],
+        "basis": "documented-association"
+      },
+      "japanese": {
+        "text": {
+          "en": "Wishes for a long, contented life",
+          "zh-Hans": "长久安康的祝愿",
+          "zh-Hant": "長久安康的祝願",
+          "ja": "健やかな日々が続く願い"
+        },
+        "sourceIds": [
+          "jp-shrine"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Honesty of heart",
+          "zh-Hans": "真诚不欺的心",
+          "zh-Hant": "真誠不欺的心",
+          "ja": "偽りのない心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "memory",
+      "remember",
+      "loss",
+      "farewell",
+      "纪念",
+      "悼念",
+      "紀念",
+      "追悼",
+      "偲ぶ"
+    ],
+    "occasions": [
+      "memorial"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "chinese",
+          "japanese",
+          "western"
+        ],
+        "avoidUnless": [
+          "memorial"
+        ],
+        "reason": {
+          "en": "Often read as a mourning flower; reserved here for memorial messages.",
+          "zh-Hans": "部分习俗中用于悼念；本应用仅在纪念场景选用。",
+          "zh-Hant": "部分習俗中用於悼念；本應用僅在紀念情境選用。",
+          "ja": "弔いを連想させる場合があるため、ここでは追悼に限ります。"
+        },
+        "sourceIds": [
+          "shanghai-culture",
+          "caution-editorial"
+        ]
+      }
+    ],
+    "color": "#ece6d5",
+    "form": "daisy"
+  },
+  {
+    "id": "lily",
+    "scientific": "Lilium candidum",
+    "names": {
+      "en": "White lily",
+      "zh-Hans": "白百合",
+      "zh-Hant": "白百合",
+      "ja": "白いユリ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "peace",
+      "remembrance",
+      "loss",
+      "思念",
+      "悼念",
+      "安らぎ",
+      "追悼"
+    ],
+    "occasions": [
+      "memorial"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "chinese",
+          "japanese",
+          "western"
+        ],
+        "avoidUnless": [
+          "memorial"
+        ],
+        "reason": {
+          "en": "Often read as a mourning flower; reserved here for memorial messages.",
+          "zh-Hans": "部分习俗中用于悼念；本应用仅在纪念场景选用。",
+          "zh-Hant": "部分習俗中用於悼念；本應用僅在紀念情境選用。",
+          "ja": "弔いを連想させる場合があるため、ここでは追悼に限ります。"
+        },
+        "sourceIds": [
+          "shanghai-culture",
+          "caution-editorial"
+        ]
+      }
+    ],
+    "color": "#eee6d6",
+    "form": "star"
+  },
+  {
+    "id": "carnation",
+    "scientific": "Dianthus caryophyllus",
+    "names": {
+      "en": "Pink carnation",
+      "zh-Hans": "粉康乃馨",
+      "zh-Hant": "粉康乃馨",
+      "ja": "ピンクのカーネーション"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Love that keeps caring",
+          "zh-Hans": "长久照拂的爱",
+          "zh-Hant": "長久照拂的愛",
+          "ja": "気にかけ続ける愛情"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Love that keeps caring",
+          "zh-Hans": "长久照拂的爱",
+          "zh-Hant": "長久照拂的愛",
+          "ja": "気にかけ続ける愛情"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Love that keeps caring",
+          "zh-Hans": "长久照拂的爱",
+          "zh-Hant": "長久照拂的愛",
+          "ja": "気にかけ続ける愛情"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "mother",
+      "mom",
+      "mum",
+      "care",
+      "thanks",
+      "母亲",
+      "妈妈",
+      "母親",
+      "媽媽",
+      "母",
+      "お母さん",
+      "ありがとう"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#d3a0a4",
+    "form": "rose"
+  },
+  {
+    "id": "forget-me-not",
+    "scientific": "Myosotis sylvatica",
+    "names": {
+      "en": "Forget-me-not",
+      "zh-Hans": "勿忘我",
+      "zh-Hant": "勿忘我",
+      "ja": "ワスレナグサ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Keeping someone in mind",
+          "zh-Hans": "把你记在心上",
+          "zh-Hant": "把你記在心上",
+          "ja": "忘れずに想う心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Keeping someone in mind",
+          "zh-Hans": "把你记在心上",
+          "zh-Hant": "把你記在心上",
+          "ja": "忘れずに想う心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Love that stays",
+          "zh-Hans": "长相守的爱",
+          "zh-Hant": "長相守的愛",
+          "ja": "変わらずに続く愛"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "miss",
+      "remember",
+      "distance",
+      "想你",
+      "牵挂",
+      "牽掛",
+      "想念",
+      "会いたい",
+      "忘れない"
+    ],
+    "occasions": [
+      "thinking",
+      "memorial",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#8aaac2",
+    "form": "star"
+  },
+  {
+    "id": "daisy",
+    "scientific": "Bellis perennis",
+    "names": {
+      "en": "Pink daisy",
+      "zh-Hans": "粉雏菊",
+      "zh-Hant": "粉雛菊",
+      "ja": "ピンクのデージー"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "An uncomplicated, open heart",
+          "zh-Hans": "单纯而坦然的心",
+          "zh-Hant": "單純而坦然的心",
+          "ja": "素直で開かれた心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "An uncomplicated, open heart",
+          "zh-Hans": "单纯而坦然的心",
+          "zh-Hant": "單純而坦然的心",
+          "ja": "素直で開かれた心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "An uncomplicated, open heart",
+          "zh-Hans": "单纯而坦然的心",
+          "zh-Hant": "單純而坦然的心",
+          "ja": "素直で開かれた心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "simple",
+      "happy",
+      "small",
+      "smile",
+      "快乐",
+      "快樂",
+      "微笑",
+      "笑顔"
+    ],
+    "occasions": [
+      "thinking",
+      "celebration"
+    ],
+    "cautions": [],
+    "color": "#d8b3ac",
+    "form": "daisy"
+  },
+  {
+    "id": "iris",
+    "scientific": "Iris germanica",
+    "names": {
+      "en": "Blue iris",
+      "zh-Hans": "蓝鸢尾",
+      "zh-Hant": "藍鳶尾",
+      "ja": "青いアイリス"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Confidence in what comes next",
+          "zh-Hans": "对未来怀抱信心",
+          "zh-Hant": "對未來懷抱信心",
+          "ja": "これからへの希望"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A message across the distance",
+          "zh-Hans": "跨越距离的音信",
+          "zh-Hant": "跨越距離的音信",
+          "ja": "遠くへ届ける便り"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A message across the distance",
+          "zh-Hans": "跨越距离的音信",
+          "zh-Hant": "跨越距離的音信",
+          "ja": "遠くへ届ける便り"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "message",
+      "courage",
+      "hope",
+      "信",
+      "念",
+      "希望",
+      "勇气",
+      "勇氣",
+      "手紙"
+    ],
+    "occasions": [
+      "thinking",
+      "encouragement",
+      "apology"
+    ],
+    "cautions": [],
+    "color": "#888fb2",
+    "form": "star"
+  },
+  {
+    "id": "violet",
+    "scientific": "Viola odorata",
+    "names": {
+      "en": "Sweet violet",
+      "zh-Hans": "香堇菜",
+      "zh-Hant": "香堇菜",
+      "ja": "ニオイスミレ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Gentleness without pride",
+          "zh-Hans": "谦和而不矜夸",
+          "zh-Hant": "謙和而不矜誇",
+          "ja": "おごらないやさしさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Gentleness without pride",
+          "zh-Hans": "谦和而不矜夸",
+          "zh-Hant": "謙和而不矜誇",
+          "ja": "おごらないやさしさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Staying true over time",
+          "zh-Hans": "岁月不改的忠诚",
+          "zh-Hant": "歲月不改的忠誠",
+          "ja": "時を重ねても変わらない心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "sorry",
+      "forgive",
+      "humble",
+      "sincere",
+      "抱歉",
+      "对不起",
+      "對不起",
+      "原谅",
+      "原諒",
+      "ごめん",
+      "許して"
+    ],
+    "occasions": [
+      "apology",
+      "thinking",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#9c8eaf",
+    "form": "star"
+  },
+  {
+    "id": "camellia",
+    "scientific": "Camellia japonica",
+    "names": {
+      "en": "Pink camellia",
+      "zh-Hans": "粉山茶",
+      "zh-Hant": "粉山茶",
+      "ja": "ピンクのツバキ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Beauty without display",
+          "zh-Hans": "不事张扬的美好",
+          "zh-Hant": "不事張揚的美好",
+          "ja": "飾らない美しさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Beauty without display",
+          "zh-Hans": "不事张扬的美好",
+          "zh-Hant": "不事張揚的美好",
+          "ja": "飾らない美しさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Beauty without display",
+          "zh-Hans": "不事张扬的美好",
+          "zh-Hant": "不事張揚的美好",
+          "ja": "飾らない美しさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "admire",
+      "quiet",
+      "elegance",
+      "欣赏",
+      "欣賞",
+      "谦和",
+      "謙和",
+      "控えめ"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "japanese"
+        ],
+        "avoidUnless": [
+          "gratitude",
+          "anniversary",
+          "celebration",
+          "thinking"
+        ],
+        "reason": {
+          "en": "Falling whole blossoms can carry an unhappy association in some Japanese contexts.",
+          "zh-Hans": "整朵落花在部分日本习俗中有不吉联想。",
+          "zh-Hant": "整朵落花在部分日本習俗中有不吉聯想。",
+          "ja": "花が丸ごと落ちる姿を不吉と受け取る場面もあります。"
+        },
+        "sourceIds": [
+          "caution-editorial"
+        ]
+      }
+    ],
+    "color": "#c88995",
+    "form": "rose"
+  },
+  {
+    "id": "bluebell",
+    "scientific": "Hyacinthoides non-scripta",
+    "names": {
+      "en": "Bluebell",
+      "zh-Hans": "蓝铃花",
+      "zh-Hant": "藍鈴花",
+      "ja": "ブルーベル"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A promise kept quietly",
+          "zh-Hans": "安静守住的承诺",
+          "zh-Hant": "安靜守住的承諾",
+          "ja": "静かに守る約束"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A promise kept quietly",
+          "zh-Hans": "安静守住的承诺",
+          "zh-Hant": "安靜守住的承諾",
+          "ja": "静かに守る約束"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A promise kept quietly",
+          "zh-Hans": "安静守住的承诺",
+          "zh-Hant": "安靜守住的承諾",
+          "ja": "静かに守る約束"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "promise",
+      "steady",
+      "loyal",
+      "信守",
+      "承诺",
+      "承諾",
+      "約束"
+    ],
+    "occasions": [
+      "anniversary",
+      "gratitude",
+      "apology"
+    ],
+    "cautions": [],
+    "color": "#8e9abb",
+    "form": "bell"
+  },
+  {
+    "id": "sweet-pea",
+    "scientific": "Lathyrus odoratus",
+    "names": {
+      "en": "Sweet pea",
+      "zh-Hans": "香豌豆",
+      "zh-Hant": "香豌豆",
+      "ja": "スイートピー"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A kind wish for the next chapter",
+          "zh-Hans": "向下一程道一声珍重",
+          "zh-Hant": "向下一程道一聲珍重",
+          "ja": "新しい旅立ちへの願い"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A kind wish for the next chapter",
+          "zh-Hans": "向下一程道一声珍重",
+          "zh-Hant": "向下一程道一聲珍重",
+          "ja": "新しい旅立ちへの願い"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "A kind wish for the next chapter",
+          "zh-Hans": "向下一程道一声珍重",
+          "zh-Hant": "向下一程道一聲珍重",
+          "ja": "新しい旅立ちへの願い"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "journey",
+      "goodbye",
+      "graduate",
+      "新程",
+      "毕业",
+      "畢業",
+      "旅立ち",
+      "卒業"
+    ],
+    "occasions": [
+      "celebration",
+      "thinking"
+    ],
+    "cautions": [],
+    "color": "#c19cab",
+    "form": "cup"
+  },
+  {
+    "id": "daffodil",
+    "scientific": "Narcissus pseudonarcissus",
+    "names": {
+      "en": "Daffodil",
+      "zh-Hans": "黄水仙",
+      "zh-Hant": "黃水仙",
+      "ja": "ラッパスイセン"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Good fortune at a fresh beginning",
+          "zh-Hans": "新岁伊始的吉祥",
+          "zh-Hant": "新歲伊始的吉祥",
+          "ja": "新たな始まりの幸運"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Someone held in high regard",
+          "zh-Hans": "珍视与敬意",
+          "zh-Hant": "珍視與敬意",
+          "ja": "大切に想う気持ち"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Someone held in high regard",
+          "zh-Hans": "珍视与敬意",
+          "zh-Hant": "珍視與敬意",
+          "ja": "大切に想う気持ち"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "new",
+      "year",
+      "beginning",
+      "renew",
+      "新年",
+      "元旦",
+      "新しい"
+    ],
+    "occasions": [
+      "celebration",
+      "encouragement"
+    ],
+    "cautions": [],
+    "color": "#e3c477",
+    "form": "cup"
+  },
+  {
+    "id": "snowdrop",
+    "scientific": "Galanthus nivalis",
+    "names": {
+      "en": "Snowdrop",
+      "zh-Hans": "雪滴花",
+      "zh-Hant": "雪滴花",
+      "ja": "スノードロップ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "The first hint of hope",
+          "zh-Hans": "希望初露的微光",
+          "zh-Hant": "希望初露的微光",
+          "ja": "希望の最初のきざし"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "The first hint of hope",
+          "zh-Hans": "希望初露的微光",
+          "zh-Hant": "希望初露的微光",
+          "ja": "希望の最初のきざし"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "The first hint of hope",
+          "zh-Hans": "希望初露的微光",
+          "zh-Hant": "希望初露的微光",
+          "ja": "希望の最初のきざし"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "hope",
+      "comfort",
+      "winter",
+      "雪",
+      "希望",
+      "冬",
+      "なぐさめ"
+    ],
+    "occasions": [
+      "encouragement",
+      "memorial"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "chinese"
+        ],
+        "avoidUnless": [
+          "memorial"
+        ],
+        "reason": {
+          "en": "White flowers can suggest mourning; this app avoids them for Chinese celebratory gifts.",
+          "zh-Hans": "白花可能让人联想到哀悼；本应用在中国文化的喜庆赠礼中避用。",
+          "zh-Hant": "白花可能讓人聯想到哀悼；本應用在中國文化的喜慶贈禮中避用。",
+          "ja": "白い花は弔いを連想させる場合があり、中国の祝い事ではここでは控えます。"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ]
+      }
+    ],
+    "color": "#e4e9df",
+    "form": "bell"
+  },
+  {
+    "id": "crocus",
+    "scientific": "Crocus vernus",
+    "names": {
+      "en": "Spring crocus",
+      "zh-Hans": "春番红花",
+      "zh-Hant": "春番紅花",
+      "ja": "春のクロッカス"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Joy at a new beginning",
+          "zh-Hans": "初始时的雀跃",
+          "zh-Hant": "初始時的雀躍",
+          "ja": "始まりを喜ぶ心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Joy at a new beginning",
+          "zh-Hans": "初始时的雀跃",
+          "zh-Hant": "初始時的雀躍",
+          "ja": "始まりを喜ぶ心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Joy at a new beginning",
+          "zh-Hans": "初始时的雀跃",
+          "zh-Hant": "初始時的雀躍",
+          "ja": "始まりを喜ぶ心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "spring",
+      "bright",
+      "joy",
+      "春日",
+      "开心",
+      "開心",
+      "喜び"
+    ],
+    "occasions": [
+      "celebration",
+      "encouragement"
+    ],
+    "cautions": [],
+    "color": "#ad9cc1",
+    "form": "cup"
+  },
+  {
+    "id": "gardenia",
+    "scientific": "Gardenia jasminoides",
+    "names": {
+      "en": "Gardenia",
+      "zh-Hans": "栀子花",
+      "zh-Hant": "梔子花",
+      "ja": "クチナシ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Warmth and everyday joy",
+          "zh-Hans": "温暖与日常喜悦",
+          "zh-Hant": "溫暖與日常喜悅",
+          "ja": "日々を照らす喜び"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Warmth and everyday joy",
+          "zh-Hans": "温暖与日常喜悦",
+          "zh-Hant": "溫暖與日常喜悅",
+          "ja": "日々を照らす喜び"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Warmth and everyday joy",
+          "zh-Hans": "温暖与日常喜悦",
+          "zh-Hant": "溫暖與日常喜悅",
+          "ja": "日々を照らす喜び"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "joy",
+      "happy",
+      "gentle",
+      "喜悦",
+      "喜悅",
+      "喜び",
+      "幸せ"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "chinese"
+        ],
+        "avoidUnless": [
+          "memorial"
+        ],
+        "reason": {
+          "en": "White flowers can suggest mourning; this app avoids them for Chinese celebratory gifts.",
+          "zh-Hans": "白花可能让人联想到哀悼；本应用在中国文化的喜庆赠礼中避用。",
+          "zh-Hant": "白花可能讓人聯想到哀悼；本應用在中國文化的喜慶贈禮中避用。",
+          "ja": "白い花は弔いを連想させる場合があり、中国の祝い事ではここでは控えます。"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ]
+      }
+    ],
+    "color": "#ece4ce",
+    "form": "rose"
+  },
+  {
+    "id": "jasmine",
+    "scientific": "Jasminum officinale",
+    "names": {
+      "en": "Jasmine",
+      "zh-Hans": "素馨",
+      "zh-Hant": "素馨",
+      "ja": "ジャスミン"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A friendly, welcoming spirit",
+          "zh-Hans": "亲切与友善",
+          "zh-Hant": "親切與友善",
+          "ja": "親しみやすい心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A friendly, welcoming spirit",
+          "zh-Hans": "亲切与友善",
+          "zh-Hant": "親切與友善",
+          "ja": "親しみやすい心"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A friendly, welcoming spirit",
+          "zh-Hans": "亲切与友善",
+          "zh-Hant": "親切與友善",
+          "ja": "親しみやすい心"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "kind",
+      "gentle",
+      "welcome",
+      "温柔",
+      "友善",
+      "溫柔",
+      "やさしい"
+    ],
+    "occasions": [
+      "gratitude",
+      "thinking",
+      "apology"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "chinese"
+        ],
+        "avoidUnless": [
+          "memorial"
+        ],
+        "reason": {
+          "en": "White flowers can suggest mourning; this app avoids them for Chinese celebratory gifts.",
+          "zh-Hans": "白花可能让人联想到哀悼；本应用在中国文化的喜庆赠礼中避用。",
+          "zh-Hant": "白花可能讓人聯想到哀悼；本應用在中國文化的喜慶贈禮中避用。",
+          "ja": "白い花は弔いを連想させる場合があり、中国の祝い事ではここでは控えます。"
+        },
+        "sourceIds": [
+          "shanghai-culture"
+        ]
+      }
+    ],
+    "color": "#e8e3cd",
+    "form": "star"
+  },
+  {
+    "id": "magnolia",
+    "scientific": "Magnolia liliiflora",
+    "names": {
+      "en": "Purple magnolia",
+      "zh-Hans": "紫玉兰",
+      "zh-Hant": "紫玉蘭",
+      "ja": "シモクレン"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "A quiet sense of dignity",
+          "zh-Hans": "从容而自持",
+          "zh-Hant": "從容而自持",
+          "ja": "落ち着いた品格"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A quiet sense of dignity",
+          "zh-Hans": "从容而自持",
+          "zh-Hant": "從容而自持",
+          "ja": "落ち着いた品格"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "A quiet sense of dignity",
+          "zh-Hans": "从容而自持",
+          "zh-Hant": "從容而自持",
+          "ja": "落ち着いた品格"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "respect",
+      "dignity",
+      "esteem",
+      "尊重",
+      "高雅",
+      "敬意"
+    ],
+    "occasions": [
+      "gratitude",
+      "encouragement"
+    ],
+    "cautions": [],
+    "color": "#bd99a9",
+    "form": "cup"
+  },
+  {
+    "id": "zinnia",
+    "scientific": "Zinnia elegans",
+    "names": {
+      "en": "Zinnia",
+      "zh-Hans": "百日菊",
+      "zh-Hant": "百日菊",
+      "ja": "ジニア"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Remembering a faraway friend",
+          "zh-Hans": "想念远方的朋友",
+          "zh-Hant": "想念遠方的朋友",
+          "ja": "遠くの友を想う"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Remembering a faraway friend",
+          "zh-Hans": "想念远方的朋友",
+          "zh-Hant": "想念遠方的朋友",
+          "ja": "遠くの友を想う"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Remembering a faraway friend",
+          "zh-Hans": "想念远方的朋友",
+          "zh-Hant": "想念遠方的朋友",
+          "ja": "遠くの友を想う"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "friend",
+      "distance",
+      "miss",
+      "friendship",
+      "朋友",
+      "想你",
+      "友情",
+      "友達",
+      "会いたい"
+    ],
+    "occasions": [
+      "thinking",
+      "gratitude"
+    ],
+    "cautions": [],
+    "color": "#ce8d76",
+    "form": "daisy"
+  },
+  {
+    "id": "cosmos",
+    "scientific": "Cosmos bipinnatus",
+    "names": {
+      "en": "Cosmos",
+      "zh-Hans": "波斯菊",
+      "zh-Hant": "波斯菊",
+      "ja": "コスモス"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Hearts finding harmony",
+          "zh-Hans": "彼此和谐相契",
+          "zh-Hant": "彼此和諧相契",
+          "ja": "心が調和すること"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Hearts finding harmony",
+          "zh-Hans": "彼此和谐相契",
+          "zh-Hant": "彼此和諧相契",
+          "ja": "心が調和すること"
+        },
+        "sourceIds": [
+          "jp-cosmos"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Hearts finding harmony",
+          "zh-Hans": "彼此和谐相契",
+          "zh-Hant": "彼此和諧相契",
+          "ja": "心が調和すること"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "peace",
+      "harmony",
+      "sorry",
+      "together",
+      "和谐",
+      "和諧",
+      "原谅",
+      "原諒",
+      "ごめん",
+      "調和"
+    ],
+    "occasions": [
+      "apology",
+      "thinking",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#c28d9f",
+    "form": "daisy"
+  },
+  {
+    "id": "gerbera",
+    "scientific": "Gerbera jamesonii",
+    "names": {
+      "en": "Apricot gerbera",
+      "zh-Hans": "杏色非洲菊",
+      "zh-Hant": "杏色非洲菊",
+      "ja": "杏色のガーベラ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Hope, with one step forward",
+          "zh-Hans": "怀抱希望向前一步",
+          "zh-Hant": "懷抱希望向前一步",
+          "ja": "希望を持って一歩進む"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Hope, with one step forward",
+          "zh-Hans": "怀抱希望向前一步",
+          "zh-Hant": "懷抱希望向前一步",
+          "ja": "希望を持って一歩進む"
+        },
+        "sourceIds": [
+          "jp-seasonal"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Warmth and everyday joy",
+          "zh-Hans": "温暖与日常喜悦",
+          "zh-Hant": "溫暖與日常喜悅",
+          "ja": "日々を照らす喜び"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "forward",
+      "courage",
+      "hope",
+      "proud",
+      "加油",
+      "希望",
+      "鼓励",
+      "鼓勵",
+      "頑張って"
+    ],
+    "occasions": [
+      "encouragement",
+      "celebration"
+    ],
+    "cautions": [],
+    "color": "#dda785",
+    "form": "daisy"
+  },
+  {
+    "id": "lisianthus",
+    "scientific": "Eustoma grandiflorum",
+    "names": {
+      "en": "Rose lisianthus",
+      "zh-Hans": "粉洋桔梗",
+      "zh-Hant": "粉洋桔梗",
+      "ja": "桃色のトルコキキョウ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Love that stays",
+          "zh-Hans": "长相守的爱",
+          "zh-Hant": "長相守的愛",
+          "ja": "変わらずに続く愛"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A heartfelt thank-you",
+          "zh-Hans": "真心的感谢",
+          "zh-Hant": "真心的感謝",
+          "ja": "心からのありがとう"
+        },
+        "sourceIds": [
+          "jp-lisianthus"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "A heartfelt thank-you",
+          "zh-Hans": "真心的感谢",
+          "zh-Hant": "真心的感謝",
+          "ja": "心からのありがとう"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "thanks",
+      "gratitude",
+      "cherish",
+      "感谢",
+      "感謝",
+      "珍惜",
+      "ありがとう"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary",
+      "apology"
+    ],
+    "cautions": [],
+    "color": "#c3a3af",
+    "form": "cup"
+  },
+  {
+    "id": "freesia",
+    "scientific": "Freesia refracta",
+    "names": {
+      "en": "Golden freesia",
+      "zh-Hans": "金色小苍兰",
+      "zh-Hant": "金色小蒼蘭",
+      "ja": "黄色のフリージア"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "friend",
+      "trust",
+      "thanks",
+      "友谊",
+      "友誼",
+      "信任",
+      "友達",
+      "信頼"
+    ],
+    "occasions": [
+      "gratitude",
+      "thinking",
+      "apology"
+    ],
+    "cautions": [],
+    "color": "#dbbe7e",
+    "form": "bell"
+  },
+  {
+    "id": "mimosa",
+    "scientific": "Acacia dealbata",
+    "names": {
+      "en": "Mimosa",
+      "zh-Hans": "银荆",
+      "zh-Hant": "銀荊",
+      "ja": "ミモザ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Friendship and mutual trust",
+          "zh-Hans": "友谊与相互信任",
+          "zh-Hant": "友誼與相互信任",
+          "ja": "友情と信頼"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "friend",
+      "warm",
+      "thanks",
+      "solidarity",
+      "友谊",
+      "友誼",
+      "团结",
+      "團結",
+      "友情"
+    ],
+    "occasions": [
+      "gratitude",
+      "encouragement"
+    ],
+    "cautions": [],
+    "color": "#cfb56e",
+    "form": "spike"
+  },
+  {
+    "id": "delphinium",
+    "scientific": "Delphinium elatum",
+    "names": {
+      "en": "Blue delphinium",
+      "zh-Hans": "蓝飞燕草",
+      "zh-Hant": "藍飛燕草",
+      "ja": "青いデルフィニウム"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Wanting happiness for you",
+          "zh-Hans": "愿你幸福的心意",
+          "zh-Hant": "願你幸福的心意",
+          "ja": "あなたの幸せを願う"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Wanting happiness for you",
+          "zh-Hans": "愿你幸福的心意",
+          "zh-Hant": "願你幸福的心意",
+          "ja": "あなたの幸せを願う"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Wanting happiness for you",
+          "zh-Hans": "愿你幸福的心意",
+          "zh-Hant": "願你幸福的心意",
+          "ja": "あなたの幸せを願う"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "happy",
+      "wish",
+      "support",
+      "幸福",
+      "祝愿",
+      "祝願",
+      "幸せ"
+    ],
+    "occasions": [
+      "anniversary",
+      "celebration",
+      "encouragement"
+    ],
+    "cautions": [],
+    "color": "#91a3bf",
+    "form": "spike"
+  },
+  {
+    "id": "babys-breath",
+    "scientific": "Gypsophila paniculata",
+    "names": {
+      "en": "Pink baby’s breath",
+      "zh-Hans": "粉满天星",
+      "zh-Hant": "粉滿天星",
+      "ja": "桃色のカスミソウ"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Love that stays",
+          "zh-Hans": "长相守的爱",
+          "zh-Hant": "長相守的愛",
+          "ja": "変わらずに続く愛"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "A clear, untroubled heart",
+          "zh-Hans": "清澈不染的心",
+          "zh-Hant": "清澈不染的心",
+          "ja": "濁りのない心"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Love that stays",
+          "zh-Hans": "长相守的爱",
+          "zh-Hant": "長相守的愛",
+          "ja": "変わらずに続く愛"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "lasting",
+      "love",
+      "accompany",
+      "陪伴",
+      "长久",
+      "長久",
+      "いつも",
+      "愛"
+    ],
+    "occasions": [
+      "anniversary",
+      "thinking"
+    ],
+    "cautions": [],
+    "color": "#d7b0b3",
+    "form": "star"
+  },
+  {
+    "id": "ranunculus",
+    "scientific": "Ranunculus asiaticus",
+    "names": {
+      "en": "Golden ranunculus",
+      "zh-Hans": "金色花毛茛",
+      "zh-Hant": "金色花毛茛",
+      "ja": "黄色のラナンキュラス"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Delight in your presence",
+          "zh-Hans": "因你的存在而欣喜",
+          "zh-Hant": "因你的存在而欣喜",
+          "ja": "あなたの魅力に喜ぶ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Gentle affection",
+          "zh-Hans": "温柔的牵挂",
+          "zh-Hant": "溫柔的牽掛",
+          "ja": "やさしい思いやり"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Delight in your presence",
+          "zh-Hans": "因你的存在而欣喜",
+          "zh-Hant": "因你的存在而欣喜",
+          "ja": "あなたの魅力に喜ぶ"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "kind",
+      "thoughtful",
+      "appreciate",
+      "体贴",
+      "體貼",
+      "关怀",
+      "關懷",
+      "心づかい"
+    ],
+    "occasions": [
+      "gratitude",
+      "anniversary"
+    ],
+    "cautions": [],
+    "color": "#dab582",
+    "form": "rose"
+  },
+  {
+    "id": "blue-star",
+    "scientific": "Oxypetalum coeruleum",
+    "names": {
+      "en": "Blue star",
+      "zh-Hans": "蓝星花",
+      "zh-Hant": "藍星花",
+      "ja": "ブルースター"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Happiness in a shared life",
+          "zh-Hans": "相伴一生的幸福",
+          "zh-Hant": "相伴一生的幸福",
+          "ja": "ともに歩む幸せ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Happiness in a shared life",
+          "zh-Hans": "相伴一生的幸福",
+          "zh-Hant": "相伴一生的幸福",
+          "ja": "ともに歩む幸せ"
+        },
+        "sourceIds": [
+          "jp-handbook"
+        ],
+        "basis": "documented-association"
+      },
+      "western": {
+        "text": {
+          "en": "Happiness in a shared life",
+          "zh-Hans": "相伴一生的幸福",
+          "zh-Hant": "相伴一生的幸福",
+          "ja": "ともに歩む幸せ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      }
+    },
+    "tags": [
+      "happy",
+      "shared",
+      "wedding",
+      "婚礼",
+      "婚禮",
+      "相伴",
+      "結婚"
+    ],
+    "occasions": [
+      "anniversary",
+      "celebration"
+    ],
+    "cautions": [],
+    "color": "#9eb9c5",
+    "form": "star"
+  },
+  {
+    "id": "lavender",
+    "scientific": "Lavandula angustifolia",
+    "names": {
+      "en": "Lavender",
+      "zh-Hans": "薰衣草",
+      "zh-Hant": "薰衣草",
+      "ja": "ラベンダー"
+    },
+    "meanings": {
+      "chinese": {
+        "text": {
+          "en": "Rest and gentle quiet",
+          "zh-Hans": "安宁与轻柔的平静",
+          "zh-Hant": "安寧與輕柔的平靜",
+          "ja": "安らぎと穏やかさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "japanese": {
+        "text": {
+          "en": "Rest and gentle quiet",
+          "zh-Hans": "安宁与轻柔的平静",
+          "zh-Hant": "安寧與輕柔的平靜",
+          "ja": "安らぎと穏やかさ"
+        },
+        "sourceIds": [
+          "contemporary-convention"
+        ],
+        "basis": "contemporary-editorial"
+      },
+      "western": {
+        "text": {
+          "en": "Unease about trust (historical)",
+          "zh-Hans": "对信任的疑虑（历史花语）",
+          "zh-Hant": "對信任的疑慮（歷史花語）",
+          "ja": "信頼への疑い（歴史的な意味）"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ],
+        "basis": "documented-association"
+      }
+    },
+    "tags": [
+      "quiet",
+      "rest",
+      "calm",
+      "平静",
+      "宁静",
+      "平靜",
+      "寧靜",
+      "休息",
+      "穏やか"
+    ],
+    "occasions": [
+      "encouragement",
+      "thinking"
+    ],
+    "cautions": [
+      {
+        "cultures": [
+          "western"
+        ],
+        "avoidUnless": [],
+        "reason": {
+          "en": "Some Victorian dictionaries connect it with distrust; excluded from new Western and mixed gifts.",
+          "zh-Hans": "部分维多利亚花语中与疑虑有关；新的西方或混合文化赠礼中不选用。",
+          "zh-Hant": "部分維多利亞花語中與疑慮有關；新的西方或混合文化贈禮中不選用。",
+          "ja": "古い西洋の花言葉には不信という読みがあるため、新しい西洋・ミックスの贈り物には選びません。"
+        },
+        "sourceIds": [
+          "victorian-1884"
+        ]
+      }
+    ],
+    "color": "#a69bb5",
+    "form": "spike"
+  }
+]
