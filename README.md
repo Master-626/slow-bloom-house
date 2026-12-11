@@ -2,11 +2,11 @@
 
 **A real message, a little garden, eighteen unhurried days.**
 
-**Try it:** https://master-626.github.io/slow-bloom-house/
+[Open Slow Bloom House](https://master-626.github.io/slow-bloom-house/) · [Run locally](#run-locally) · [中文简介](#中文简介)
 
 Slow Bloom House is an original, open-source flower gift that runs entirely as a static website. Write a thank-you, an apology, a memory, or an ordinary “I miss you.” A local flower lexicon chooses a thoughtful arrangement. Review the little letter, choose a pot, and send a link to a plant that gradually opens from first leaves to full bloom.
 
-The recipient needs **no account and no API key**. The default sender experience needs neither, too. Optional AI uses the sender’s own key and connects directly to their selected provider.
+The default experience runs locally in the browser and requires no account or API key. Recipients need only the complete gift link. If you enable AI, the browser sends the confirmed request directly to your selected provider using your key.
 
 ![The original procedural garden and paper interface in Slow Bloom House](docs/preview.png)
 
@@ -173,6 +173,8 @@ The dataset schema is documented in [src/data/README.md](src/data/README.md). Pr
 
 ## Flower meanings and contributions
 
+Open **Flower language** in the header and type part of a common or scientific name to find a flower. Search matches names in all four supported languages, regardless of the current interface language. Clear the field to show all 36 entries.
+
 Flower language is culturally variable. Color, occasion, locality, and personal experience can change a meaning. The data keeps separate cultural annotations and flags sensitive associations. “Mixed” mode uses the union of cautions. White chrysanthemums and white lilies are deliberately reserved for remembrance in this app; that is a cautious product rule, not a claim about every recipient.
 
 Entries cite references through `sourceIds`. The source catalog distinguishes public-domain historical material, public cultural resources, contemporary conventions, and editorial caution rules. `basis` metadata separates documented associations from modern adaptations. Original annotations are paraphrases, not copied dictionary paragraphs. Referenced source documents keep their own copyright; MIT covers this repository’s original data and code.
@@ -199,19 +201,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [DESIGN.md](DESIGN.md) for implementa
 
 ## 中文简介
 
-**慢生花房**是一款纯静态、开源的数字花礼应用：把真心话写成一张小笺，搭配有文化寓意的花朵，送出一盆在 **18 天**里慢慢生长、此后始终盛开的立体植物。
+**慢生花房**是一款纯静态、开源的数字花礼应用。写下心意，选好花盆并确认小笺，就能分享一盆在 **18 天**内逐渐盛开的立体植物。收花人打开完整链接即可欣赏、预览生长阶段或导出海报。
 
-默认使用浏览器内的离线花语词典，无需密钥、账户或后端；收花人只需打开完整链接。内置 36 种花，提供中文诗意花语、日本花言叶及西方传统花语，并针对追思等情境做谨慎筛选。支持英语、简体中文、繁体中文和日语；提供三种花盆、时间预览、海报 PNG、生长 WebM 和 19 帧 PNG 压缩包。
+默认配花在浏览器内完成，无需账户或密钥。花语图鉴收录 36 种花，支持按四种语言的花名或学名搜索。可选 AI 功能使用自己的密钥，每次请求都需确认，内容会直接发送给所选服务商。
 
-可选使用自己的 OpenAI、Anthropic、Gemini、DeepSeek 或兼容接口密钥。每次发送（包括重新生成）都会展示当前请求内容并要求重新确认，确认弹窗与进行中的请求均可取消。取消重排会保留原搭配、小笺与已生成的链接。密钥默认仅保留在当前页面内存中；只有主动勾选「在此浏览器记住密钥」并提交后才会保存，可随时取消记住或一键忘记。纯离线使用不会创建 localStorage 记录。AI 模式下，浏览器直接连接所选服务商，失败时给出分类说明；服务商会按其政策处理请求内容。AI 配花理由会在审核页展示，分享链接仍只保留本地花语与确认后的小笺。
+分享链接包含确认后的小笺和可选显示名称，内容未经加密，持有链接的人都可读取和转发。
 
-**分享链接并未加密。** 链接包含确认后的小笺、显示名称及植物参数，持有链接的人都能阅读和转发；链接无法撤销。小笺可能引用原始留言，但不会另行包含完整留言字段或密钥。请勿把私密心意公开发布。
-
-本地启动：
-
-```sh
-npm ci
-npm run dev
-```
-
-打开终端打印的地址，保留 `/slow-bloom-house/` 路径。项目采用 MIT 许可证，制作过程使用 AI 辅助，与任何商业花礼产品均无关联。部署方法、验证结果、数据来源与贡献说明见上文及对应文档。
+本地开发需要 Node.js 22.12 或更新版本。运行 `npm ci` 和 `npm run dev`，然后打开终端显示的地址。项目采用 MIT 许可证。
