@@ -392,7 +392,10 @@ export class SlowBloomApp {
   private invalidateLink(): void {
     this.sealedUrl = ''; this.gift = null;
     const panel = this.root.querySelector<HTMLElement>('#share-panel');
-    if (panel) panel.hidden = true;
+    if (!panel || panel.hidden) return;
+    panel.hidden = true;
+    query('.steps [aria-current]', this.root).removeAttribute('aria-current');
+    query('.steps li:nth-child(2)', this.root).setAttribute('aria-current', 'step');
   }
 
   private bindReview(): void {
@@ -425,8 +428,11 @@ export class SlowBloomApp {
   }
 
   private async copyLink(): Promise<void> {
-    const success = await copyText(this.sealedUrl);
-    if (!success) { query<HTMLInputElement>('#share-url', this.root).focus(); query<HTMLInputElement>('#share-url', this.root).select(); }
+    const url = this.sealedUrl;
+    const field = query<HTMLInputElement>('#share-url', this.root);
+    const success = await copyText(url);
+    if (!field.isConnected || url !== this.sealedUrl) return;
+    if (!success) { field.focus(); field.select(); }
     this.announce(success ? 'copied' : 'manualCopy');
   }
 
@@ -509,7 +515,22 @@ export class SlowBloomApp {
 
   private openLibrary(): void {
     const dialog = query<HTMLDialogElement>('#library-dialog', this.root);
-    dialog.innerHTML = `<div class="dialog-heading"><p class="eyebrow">${this.text('library')}</p><button class="secondary" id="close-library">${this.text('close')}</button></div><h2 id="library-title">${this.text('libraryTitle')}</h2><p class="library-intro">${this.text('libraryIntro')}</p><div class="library-grid">${flowers.map((flower) => `<article><span class="flower-dot" style="background:${e(flower.color)}" aria-hidden="true"></span><h3>${e(flower.names[this.locale])}</h3><small><i>${e(flower.scientific)}</i></small>${(['chinese', 'japanese', 'western'] as const).map((culture) => `<p><strong>${this.text(culture)}</strong> ${e(meaningFor(flower, culture, this.locale))}</p>`).join('')}${flower.cautions.map((caution) => `<p class="caution"><strong>${this.text('caution')}</strong> ${e(caution.reason[this.locale])}</p>`).join('')}</article>`).join('')}</div>`;
+    dialog.innerHTML = `<div class="dialog-heading"><p class="eyebrow">${this.text('library')}</p><button class="secondary" id="close-library">${this.text('close')}</button></div><h2 id="library-title">${this.text('libraryTitle')}</h2><p class="library-intro">${this.text('libraryIntro')}</p><div class="library-search"><label for="library-search">${this.text('librarySearch')}</label><input type="search" id="library-search" autocomplete="off"></div><p id="library-empty" role="status"></p><div class="library-grid">${flowers.map((flower) => `<article><span class="flower-dot" style="background:${e(flower.color)}" aria-hidden="true"></span><h3>${e(flower.names[this.locale])}</h3><small><i>${e(flower.scientific)}</i></small>${(['chinese', 'japanese', 'western'] as const).map((culture) => `<p><strong>${this.text(culture)}</strong> ${e(meaningFor(flower, culture, this.locale))}</p>`).join('')}${flower.cautions.map((caution) => `<p class="caution"><strong>${this.text('caution')}</strong> ${e(caution.reason[this.locale])}</p>`).join('')}</article>`).join('')}</div>`;
+    const search = query<HTMLInputElement>('#library-search', dialog);
+    const empty = query('#library-empty', dialog);
+    const cards = dialog.querySelectorAll<HTMLElement>('.library-grid article');
+    const names = flowers.map((flower) => [flower.scientific, ...Object.values(flower.names)]
+      .map((name) => name.normalize('NFKC').toLowerCase()));
+    search.addEventListener('input', () => {
+      const term = search.value.trim().normalize('NFKC').toLowerCase();
+      let hasMatches = false;
+      cards.forEach((card, index) => {
+        const matches = names[index].some((name) => name.includes(term));
+        card.hidden = !matches;
+        hasMatches ||= matches;
+      });
+      empty.textContent = hasMatches ? '' : t(this.locale, 'libraryEmpty');
+    });
     dialog.showModal();
     query('#close-library', dialog).addEventListener('click', () => dialog.close());
   }
