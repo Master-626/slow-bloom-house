@@ -252,6 +252,25 @@ describe('explicit AI consent and session credentials', () => {
 });
 
 describe('dialogs, announcements, and time controls', () => {
+  it('filters the flower library by multilingual names and restores all cards when cleared', () => {
+    mount();
+    click('[data-action="library"]');
+    const dialog = el<HTMLDialogElement>('#library-dialog');
+    const visibleCards = () => [...dialog.querySelectorAll('article:not([hidden]) h3')].map((heading) => heading.textContent);
+    const initial = visibleCards();
+    expect(initial).toHaveLength(36);
+    enter('#library-search', '  向日葵  ');
+    expect(visibleCards()).toEqual(['Dwarf sunflower']);
+    enter('#library-search', 'ＨＥＬＩＡＮＴＨＵＳ');
+    expect(visibleCards()).toEqual(['Dwarf sunflower']);
+    enter('#library-search', 'no-such-flower');
+    expect(visibleCards()).toEqual([]);
+    expect(el('#library-empty').textContent).toBe(t('en', 'libraryEmpty'));
+    enter('#library-search', '   ');
+    expect(visibleCards()).toEqual(initial);
+    expect(el('#library-empty').textContent).toBe('');
+  });
+
   it('keeps backdrop dismissal working after internal clicks and repeated library openings', () => {
     mount();
     for (let round = 0; round < 3; round++) {
@@ -280,6 +299,42 @@ describe('dialogs, announcements, and time controls', () => {
     expect(el('#status').textContent).toBe(t('en', 'copied'));
     await vi.advanceTimersByTimeAsync(5000);
     expect(el('#status').textContent).toBe('');
+  });
+
+  it.each(['note', 'pot'])('returns to the arrangement step when the sealed %s changes', (field) => {
+    startCompose(); submit(); click('#seal');
+    const steps = [...root.querySelectorAll('.steps li')];
+    expect(el('.steps [aria-current]')).toBe(steps[2]);
+    if (field === 'note') enter('#note', 'A revised note.');
+    else click('input[name="pot"][value="celadon"]');
+    expect(el('#share-panel').hidden).toBe(true);
+    expect([...root.querySelectorAll('.steps [aria-current]')]).toEqual([steps[1]]);
+    click('#seal');
+    expect(el('.steps [aria-current]')).toBe(el('.steps li:last-child'));
+  });
+
+  it.each(['navigation', 'editing'])('ignores a rejected clipboard write after %s', async (action) => {
+    let rejectCopy!: (reason: Error) => void;
+    vi.mocked(navigator.clipboard.writeText).mockImplementationOnce(() => new Promise<void>((_resolve, reject) => { rejectCopy = reject; }));
+    startCompose(); submit(); click('#seal'); click('#copy-link');
+    if (action === 'navigation') click('#edit-message');
+    else enter('#note', 'A revised note.');
+    rejectCopy(new Error('Clipboard denied'));
+    await vi.advanceTimersByTimeAsync(50);
+    expect(el('#status').textContent).toBe('');
+  });
+
+  it('selects the current link for manual copying when clipboard access is denied', async () => {
+    vi.mocked(navigator.clipboard.writeText).mockRejectedValueOnce(new Error('Clipboard denied'));
+    startCompose(); submit(); click('#seal');
+    const field = el<HTMLInputElement>('#share-url');
+    field.setSelectionRange(0, 0);
+    el('#copy-link').focus();
+    click('#copy-link');
+    await vi.advanceTimersByTimeAsync(50);
+    expect(document.activeElement).toBe(field);
+    expect(field.selectionEnd).toBe(field.value.length);
+    expect(el('#status').textContent).toBe(t('en', 'manualCopy'));
   });
 
   it('cleans announcement timers on navigation and dispose', async () => {
