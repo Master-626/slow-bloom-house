@@ -143,6 +143,8 @@ export const copy = {
   errorProvider: ['The provider returned an error. Check its service status and model settings.', '服务商返回错误，请检查其服务状态和模型设置。', '服務商回傳錯誤，請檢查其服務狀態和模型設定。', '提供元がエラーを返しました。サービス状況とモデル設定を確認してください。'],
   rendererFallback: ['A light illustrated garden is shown because WebGL is unavailable. Growth and exports still work.', '当前无法使用 WebGL，已显示轻量插画花房。生长与导出仍可使用。', '目前無法使用 WebGL，已顯示輕量插畫花房。生長與匯出仍可使用。', 'WebGLを利用できないため、軽量なイラストで表示しています。成長や書き出しは利用できます。'],
   gardenLabel: ['Procedural flower garden. Drag horizontally or use the left and right arrow keys to turn the view.', '程序生成的花房。水平拖动或使用键盘左右方向键旋转视角。', '程式生成的花房。水平拖動或使用鍵盤左右方向鍵旋轉視角。', 'プログラムで育てた庭。横にドラッグするか、左右の矢印キーで向きを変えられます。'],
+  librarySearch: ['Search by flower name', '按花名搜索', '依花名搜尋', '花の名前で検索'],
+  libraryEmpty: ['No flowers match your search.', '没有找到匹配的花。', '找不到符合搜尋條件的花。', '該当する花が見つかりません。'],
   libraryTitle: ['A small atlas of flower feelings', '一本小小的花语图鉴', '一本小小的花語圖鑑', '花と想いの小さな図鑑'],
   libraryIntro: ['These are invitations, not universal rules. Meanings depend on place, color, and context. Our original notes cite their cultural references in the open dataset.', '这些寓意是表达的邀请，并非通用规则。花语因地域、颜色和情境而异。原创释义及文化来源均收录于开放数据集。', '這些寓意是表達的邀請，並非通用規則。花語因地域、顏色和情境而異。原創釋義及文化來源均收錄於開放資料集。', '花ことばは決まりではなく、想いを伝えるヒントです。地域・色・場面によって異なります。独自にまとめた説明と文化資料は公開データに収録しています。'],
   caution: ['Cultural care', '文化提示', '文化提示', '文化への配慮'],
